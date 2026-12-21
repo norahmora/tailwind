@@ -1,6 +1,6 @@
-# Cumbre — Bootstrap vs Tailwind
+# Cumbre — versión Tailwind
 
-Web con Express que muestra un header, un listado de tarjetas y un footer, maquetada dos veces (Bootstrap y Tailwind) con los mismos datos.
+Web con Express que muestra un header, un listado de tarjetas y un footer, maquetada con Tailwind. La versión con Bootstrap está en otro repositorio.
 
 ## Tecnologías
 
@@ -19,6 +19,8 @@ Clona el repositorio e instala las dependencias:
 ## Ejecución
 
     npm start
+
+`npm start` compila antes el CSS de Tailwind (`npm run build:css`), que genera `public/stylesheets/tailwind.css` a partir de `entrada.css`.
 
 La aplicación estará disponible en `http://localhost:3000`.
 
@@ -39,14 +41,12 @@ La aplicación estará disponible en `http://localhost:3000`.
 | Método | Ruta | Descripción |
 |--------|------|-------------|
 | GET | `/` | Página principal |
-| GET | `/bootstrap` | Header, tarjetas y footer maquetados con Bootstrap |
 | GET | `/tailwind` | Header, tarjetas y footer maquetados con Tailwind |
 
 ## Historias de usuario
 
-- [ ] HU1: `GET /bootstrap` renderiza `bootstrap.ejs` con los datos
-- [ ] HU2: `GET /tailwind` renderiza `tailwind.ejs` con los datos
-- [ ] HU3: tarjetas en 3 columnas (escritorio), 2 (tablet) y 1 (móvil)
+- [ ] HU1: `GET /tailwind` renderiza `tailwind.ejs` con los datos
+- [ ] HU2: tarjetas en 3 columnas (escritorio), 2 (tablet) y 1 (móvil)
 
 ## Comparativa Bootstrap vs Tailwind
 
