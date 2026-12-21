@@ -40,12 +40,12 @@ La aplicación estará disponible en `http://localhost:3000`.
 
 | Método | Ruta | Descripción |
 |--------|------|-------------|
-| GET | `/` | Página principal |
+| GET | `/` | Redirige a `/tailwind` |
 | GET | `/tailwind` | Header, tarjetas y footer maquetados con Tailwind |
 
 ## Historias de usuario
 
-- [ ] HU1: `GET /tailwind` renderiza `tailwind.ejs` con los datos
+- [x] HU1: `GET /tailwind` renderiza `tailwind.ejs` con los datos
 - [ ] HU2: tarjetas en 3 columnas (escritorio), 2 (tablet) y 1 (móvil)
 
 ## Comparativa Bootstrap vs Tailwind

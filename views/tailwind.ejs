@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title><%= cabecera.nombre %> · Tailwind</title>
+    <link rel="stylesheet" href="/stylesheets/tailwind.css">
+  </head>
+  <body>
+    <%- include('partials/header') %>
+
+    <main>
+      <%# Listado de tarjetas: un article por cada elemento del array %>
+      <section>
+        <% tarjetas.forEach(function(tarjeta) { %>
+          <article>
+            <figure>
+              <img src="<%= tarjeta.imagen %>" alt="<%= tarjeta.titulo %>">
+              <figcaption><%= tarjeta.etiqueta %></figcaption>
+            </figure>
+            <h2><%= tarjeta.titulo %></h2>
+            <p><%= tarjeta.descripcion %></p>
+          </article>
+        <% }); %>
+      </section>
+    </main>
+
+    <%- include('partials/footer') %>
+
+    <script src="/javascripts/app.js"></script>
+  </body>
+</html>

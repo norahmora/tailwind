@@ -1,7 +1,6 @@
-<%# Cabecera común: título de la app y navegación %>
-<header class="cabecera">
-  <h1>Cumbre</h1>
-  <nav class="navegacion">
-    <a href="/">Inicio</a>
-  </nav>
+<%# Cabecera común: logo, nombre del sitio y eslogan (vienen de res.locals.cabecera) %>
+<header>
+  <img src="<%= cabecera.logo %>" alt="Logo de <%= cabecera.nombre %>">
+  <h1><%= cabecera.nombre %></h1>
+  <p><%= cabecera.slogan %></p>
 </header>

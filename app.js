@@ -5,6 +5,7 @@ var cookieParser = require('cookie-parser');
 var logger = require('morgan');
 
 var indexRouter = require('./routes/index');
+const { obtenerCabecera } = require('./data/data');
 
 var app = express();
 
@@ -17,6 +18,12 @@ app.use(express.json());
 app.use(express.urlencoded({ extended: false }));
 app.use(cookieParser());
 app.use(express.static(path.join(__dirname, 'public')));
+
+/* Datos de la cabecera (logo, nombre, slogan) disponibles en todas las vistas */
+app.use(function(req, res, next) {
+  res.locals.cabecera = obtenerCabecera();
+  next();
+});
 
 app.use('/', indexRouter);
 
