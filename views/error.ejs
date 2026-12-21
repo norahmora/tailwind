@@ -6,14 +6,14 @@
     <title>Error</title>
     <link rel="stylesheet" href="/stylesheets/tailwind.css">
   </head>
-  <body>
+  <body class="min-h-screen flex flex-col bg-gray-100 text-gray-800">
     <%- include('partials/header') %>
 
     <%# Página de error: código, mensaje y enlace de vuelta %>
-    <main class="principal">
-      <h2>Error <%= error.status || 404 %></h2>
+    <main class="flex-1 w-full max-w-6xl mx-auto p-6">
+      <h2 class="text-2xl font-bold mb-2">Error <%= error.status || 404 %></h2>
       <p><%= message %></p>
-      <a href="/">Volver al inicio</a>
+      <a href="/" class="text-emerald-800 underline">Volver al inicio</a>
     </main>
 
     <%- include('partials/footer') %>

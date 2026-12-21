@@ -6,20 +6,23 @@
     <title><%= cabecera.nombre %> · Tailwind</title>
     <link rel="stylesheet" href="/stylesheets/tailwind.css">
   </head>
-  <body>
+  <body class="min-h-screen flex flex-col bg-gray-100 text-gray-800">
     <%- include('partials/header') %>
 
-    <main>
-      <%# Listado de tarjetas: un article por cada elemento del array %>
-      <section>
+    <main class="flex-1 w-full max-w-6xl mx-auto p-6">
+      <%# Listado de tarjetas: 1 columna en móvil, 2 en tablet (md) y 3 en escritorio (lg) %>
+      <section class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
         <% tarjetas.forEach(function(tarjeta) { %>
-          <article>
+          <%# Tarjeta: imagen, etiqueta, título y descripción %>
+          <article class="bg-white rounded-lg shadow overflow-hidden">
             <figure>
-              <img src="<%= tarjeta.imagen %>" alt="<%= tarjeta.titulo %>">
-              <figcaption><%= tarjeta.etiqueta %></figcaption>
+              <img src="<%= tarjeta.imagen %>" alt="<%= tarjeta.titulo %>" class="w-full h-48 object-cover">
+              <figcaption class="inline-block mt-4 ml-4 px-3 py-1 rounded-full bg-emerald-100 text-emerald-800 text-sm font-semibold"><%= tarjeta.etiqueta %></figcaption>
             </figure>
-            <h2><%= tarjeta.titulo %></h2>
-            <p><%= tarjeta.descripcion %></p>
+            <div class="p-4">
+              <h2 class="text-xl font-bold mb-2"><%= tarjeta.titulo %></h2>
+              <p class="text-gray-600"><%= tarjeta.descripcion %></p>
+            </div>
           </article>
         <% }); %>
       </section>

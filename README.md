@@ -46,7 +46,7 @@ La aplicación estará disponible en `http://localhost:3000`.
 ## Historias de usuario
 
 - [x] HU1: `GET /tailwind` renderiza `tailwind.ejs` con los datos
-- [ ] HU2: tarjetas en 3 columnas (escritorio), 2 (tablet) y 1 (móvil)
+- [x] HU2: tarjetas en 3 columnas (escritorio), 2 (tablet) y 1 (móvil)
 
 ## Comparativa Bootstrap vs Tailwind
 

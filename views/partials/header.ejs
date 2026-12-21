@@ -1,6 +1,10 @@
 <%# Cabecera común: logo, nombre del sitio y eslogan (vienen de res.locals.cabecera) %>
-<header>
-  <img src="<%= cabecera.logo %>" alt="Logo de <%= cabecera.nombre %>">
-  <h1><%= cabecera.nombre %></h1>
-  <p><%= cabecera.slogan %></p>
+<header class="bg-emerald-800 text-white">
+  <div class="max-w-6xl mx-auto p-6 flex items-center gap-4">
+    <img src="<%= cabecera.logo %>" alt="Logo de <%= cabecera.nombre %>" class="w-16 h-16 rounded-full">
+    <div>
+      <h1 class="text-3xl font-bold"><%= cabecera.nombre %></h1>
+      <p class="text-emerald-100"><%= cabecera.slogan %></p>
+    </div>
+  </div>
 </header>
