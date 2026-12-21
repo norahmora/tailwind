@@ -48,6 +48,15 @@ La aplicación estará disponible en `http://localhost:3000`.
 - [x] HU1: `GET /tailwind` renderiza `tailwind.ejs` con los datos
 - [x] HU2: tarjetas en 3 columnas (escritorio), 2 (tablet) y 1 (móvil)
 
+## CSS propio
+
+Ninguna línea. `public/stylesheets/entrada.css` solo contiene `@import "tailwindcss";`, que es la entrada que necesita el compilador de Tailwind.
+
 ## Comparativa Bootstrap vs Tailwind
 
-[Pendiente: 5-8 líneas sobre qué resultó más cómodo en cada framework y la diferencia entre clases utilitarias y componentes.]
+- **Tailwind** me resultó más cómodo para hacer el diseño. Todo se escribe en la misma línea del HTML, sin cambiar de archivo, y el resultado es más compacto.
+- A cambio, las etiquetas se llenan de clases y la vista se ensucia mucho, lo que dificulta leerla y mantenerla.
+- Además, frente al CSS vanilla hay cosas que no se pueden hacer con una clase o que obligan a escribir clases muy largas, así que en algunos casos limita.
+- **Bootstrap** fue más cómodo para empezar rápido: con `card`, `row` o `col-md-6` la estructura ya sale hecha.
+- La diferencia es que las **clases utilitarias** (Tailwind) aplican una sola propiedad cada una y el diseño se construye combinándolas.
+- Los **componentes** (Bootstrap) traen un diseño completo con un solo nombre: escribes menos, pero todas las webs se parecen y personalizarlas cuesta más.
