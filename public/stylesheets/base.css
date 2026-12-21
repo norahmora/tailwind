@@ -1,0 +1,36 @@
+/* Estilos base */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  color: var(--color-texto);
+  background: var(--color-fondo);
+}
+
+/* Contenido centrado */
+main {
+  max-width: var(--ancho-maximo);
+  margin: 0 auto;
+  padding: 1rem;
+}
+
+/* Cabecera y pie */
+header,
+footer {
+  background: var(--color-principal);
+  color: var(--color-claro);
+  padding: 1rem;
+}
+
+/* Navegación en línea */
+nav {
+  display: flex;
+  gap: 1rem;
+}
+
+nav a {
+  color: var(--color-claro);
+}

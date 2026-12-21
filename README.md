@@ -1,0 +1,53 @@
+# Cumbre — Bootstrap vs Tailwind
+
+Web con Express que muestra un header, un listado de tarjetas y un footer, maquetada dos veces (Bootstrap y Tailwind) con los mismos datos.
+
+## Tecnologías
+
+- Node.js y Express (estructura creada con Express Generator)
+- Plantillas EJS con partials
+- HTML5 semántico
+- Tailwind
+- Vanilla JavaScript
+
+## Instalación
+
+Clona el repositorio e instala las dependencias:
+
+    npm install
+
+## Ejecución
+
+    npm start
+
+La aplicación estará disponible en `http://localhost:3000`.
+
+## Estructura del proyecto
+
+    proyecto/
+    ├── app.js              # Configuración de Express y middlewares globales
+    ├── bin/www             # Punto de entrada que crea y arranca el servidor HTTP
+    ├── routes/index.js     # Rutas de la aplicación (controladores)
+    ├── data/               # Módulo de acceso a datos y archivo JSON (proporcionados)
+    ├── views/              # Plantillas EJS
+    │   └── partials/       # Cabecera, pie y componentes reutilizables
+    ├── public/             # Archivos estáticos (CSS, JS del cliente, imágenes)
+    └── README.md
+
+## Rutas principales
+
+| Método | Ruta | Descripción |
+|--------|------|-------------|
+| GET | `/` | Página principal |
+| GET | `/bootstrap` | Header, tarjetas y footer maquetados con Bootstrap |
+| GET | `/tailwind` | Header, tarjetas y footer maquetados con Tailwind |
+
+## Historias de usuario
+
+- [ ] HU1: `GET /bootstrap` renderiza `bootstrap.ejs` con los datos
+- [ ] HU2: `GET /tailwind` renderiza `tailwind.ejs` con los datos
+- [ ] HU3: tarjetas en 3 columnas (escritorio), 2 (tablet) y 1 (móvil)
+
+## Comparativa Bootstrap vs Tailwind
+
+[Pendiente: 5-8 líneas sobre qué resultó más cómodo en cada framework y la diferencia entre clases utilitarias y componentes.]
